@@ -1,0 +1,67 @@
+{
+  "bank": {
+    "bankCode": "B123",
+    "name": "ABC Bank",
+    "branches": [
+      "bic"
+    ]
+  },
+  "accounts": [
+    {
+      "accountNumber": "230701194",
+      "holderName": "monic",
+      "balance": 5500.0,
+      "accountType": "savings",
+      "status": "active",
+      "pin": "2005",
+      "failed_pin_attempts": 0,
+      "locked_until": null,
+      "is_external": false
+    },
+    {
+      "accountNumber": "234567",
+      "holderName": "holder",
+      "balance": 31100.0,
+      "accountType": "current",
+      "status": "active",
+      "pin": "2005",
+      "failed_pin_attempts": 0,
+      "locked_until": null,
+      "is_external": false
+    },
+    {
+      "accountNumber": "789000",
+      "holderName": "jason",
+      "balance": 500.0,
+      "accountType": "savings",
+      "status": "active",
+      "pin": "2005",
+      "failed_pin_attempts": 0,
+      "locked_until": null,
+      "is_external": false
+    }
+  ],
+  "customers": {
+    "194": {
+      "name": "monic auditya",
+      "phone": "8825511797",
+      "accountNumbers": [
+        "230701194"
+      ]
+    },
+    "2345": {
+      "name": "holder",
+      "phone": "2345678",
+      "accountNumbers": [
+        "234567"
+      ]
+    },
+    "307": {
+      "name": "jason",
+      "phone": "23456780",
+      "accountNumbers": [
+        "789000"
+      ]
+    }
+  }
+}
